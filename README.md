@@ -1,131 +1,96 @@
-\<!-- PROFILE HEADER -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:07152E,50:123B70,100:168AAD&height=210&section=header&text=AKSHURODGE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=HPC%20%7C%20Parallel%20Computing%20%7C%20AI&descSize=18&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:07152E,50:123B70,100:168AAD\&height=210\&section=header\&text=AKSHURODGE\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=HPC%20%7C%20Parallel%20Computing%20%7C%20AI\&descSize=18\&descAlignY=60)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07152E,50:123B70,100:168AAD&height=210&section=header&text=AKSHURODGE&fontSize=48&fontColor=FFFFFF&desc=HPC%20%7C%20Parallel%20Computing%20%7C%20AI" width="100%" />
 
 # Hi, I'm Akshurodge 👋
 
 ### HPC & AI Enthusiast | Parallel Computing | Linux Systems
 
-**Exploring the power of parallelism, distributed systems and intelligent computing.**
+**Building intelligent and high-performance computing solutions.**
 
-\
+[![GitHub](https://img.shields.io/badge/GitHub-akshurodge-181717?style=for-the-badge&logo=github)](https://github.com/akshurodge)
 
-
-\</div>
-
----
-
-## ⚡ About Me
-
-- 🎓 Computer Science Graduate with an interest in HPC and AI.
-- 🖥️ Interested in parallel and distributed computing.
-- 🚀 Building hybrid cluster monitoring and automation solutions.
-- 🤖 Exploring AI-driven anomaly detection and intelligent troubleshooting.
-- 🐧 Working with Linux, cluster environments and automation tools.
-- 📚 Continuously learning performance optimization and GPU computing.
+</div>
 
 ---
 
-## 🧠 Technical Arsenal
+## ⚡ ABOUT ME
 
-\<div align="center">
+🎓 Computer Science Graduate
 
-### Programming Languages
+🖥️ Interested in High Performance Computing and Parallel Programming.
 
-\<img src="[https://skillicons.dev/icons?i=c,python,java,bash&theme=dark](https://skillicons.dev/icons?i=c,python,java,bash\&theme=dark)" />
+🚀 Working on AI-driven hybrid cluster monitoring and automation.
 
-### HPC & Parallel Computing
+🐧 Exploring Linux, distributed systems and cluster computing.
 
-\<img src="[https://img.shields.io/badge/MPI-Parallel%20Computing-1769AA?style=for-the-badge](https://img.shields.io/badge/MPI-Parallel%20Computing-1769AA?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/OpenMP-Multithreading-248B45?style=for-the-badge](https://img.shields.io/badge/OpenMP-Multithreading-248B45?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/CUDA-GPU%20Computing-76B900?style=for-the-badge](https://img.shields.io/badge/CUDA-GPU%20Computing-76B900?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Slurm-Job%20Scheduling-4479A1?style=for-the-badge](https://img.shields.io/badge/Slurm-Job%20Scheduling-4479A1?style=for-the-badge)"/>
-
-### Tools & Technologies
-
-\<img src="[https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github,postgres,fastapi&theme=dark](https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github,postgres,fastapi\&theme=dark)" />
-
-### AI & Machine Learning
-
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy)"/> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas)"/> \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Isolation%20Forest-Anomaly%20Detection-674EA7?style=for-the-badge](https://img.shields.io/badge/Isolation%20Forest-Anomaly%20Detection-674EA7?style=for-the-badge)"/>
-
-\</div>
+🤖 Interested in Machine Learning and GPU Computing.
 
 ---
 
-## 🚀 Featured Projects
+## 🧠 TECHNICAL SKILLS
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+**Programming Languages**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
+
+**Parallel & HPC Computing**
+
+![MPI](https://img.shields.io/badge/MPI-Parallel_Computing-1769AA?style=for-the-badge)
+![OpenMP](https://img.shields.io/badge/OpenMP-248B45?style=for-the-badge)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia)
+![Slurm](https://img.shields.io/badge/Slurm-4479A1?style=for-the-badge)
+
+**Tools & Platforms**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
+
+---
+
+## 🚀 FEATURED PROJECTS
 
 ### ⚡ HybridHPC-Autopilot
 
-**AI-Driven Hybrid Cluster Monitoring and Automated Troubleshooting System**
+AI-Driven Hybrid Cluster Monitoring and Automated Troubleshooting System.
 
 - Hybrid HPC cluster monitoring.
-- AI-based anomaly detection.
-- Automated troubleshooting with Ansible.
-- Incident tracking using PostgreSQL.
+- AI anomaly detection using Isolation Forest.
+- Automated troubleshooting using Ansible.
+- Incident management using PostgreSQL.
 - Prometheus monitoring and Slack notifications.
 
-**Tech:** Python · Ansible · PostgreSQL · Prometheus · FastAPI
-
-[View Project →](https://github.com/NarendraKadam1801/HybridHPC-Autopilot)
-
-\</td>
-\<td width="50%" valign="top">
+[Explore Project](https://github.com/NarendraKadam1801/HybridHPC-Autopilot)
 
 ### 💬 Chit-Chat
 
-**Java-based Chat Application**
+Java-based chat application using Spring Boot.
 
-- Backend development using Spring Boot.
-- Database integration.
-- Application development and API design.
-
-**Tech:** Java · Spring Boot · H2 · Maven
-
-[View Project →](https://github.com/akshurodge/chit-chat)
-
-\</td>
-\</tr>
-\</table>
+[Explore Project](https://github.com/akshurodge/chit-chat)
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GITHUB STATISTICS
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=akshurodge&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=akshurodge\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img src="https://github-readme-stats.vercel.app/api?username=akshurodge&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akshurodge&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akshurodge\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshurodge&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
-\<img width="95%" src="[https://streak-stats.demolab.com?user=akshurodge&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akshurodge\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+</div>
 
 ---
 
-## 🎯 Current Learning Goals
+<div align="center">
 
-- Advanced MPI and OpenMP programming.
-- GPU acceleration using CUDA.
-- HPC cluster performance optimization.
-- Distributed computing and workload scheduling.
-- AI-based system monitoring and automation.
+### ⚡ BUILDING | LEARNING | OPTIMIZING
 
----
+**Passionate about HPC, Parallel Computing and AI.**
 
-\<div align="center">
-
-### 💡 Building. Learning. Optimizing.
-
-**Interested in HPC, parallel computing and intelligent systems.**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:168AAD,50:123B70,100:07152E&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:168AAD,50:123B70,100:07152E\&height=100\&section=footer)" width="100%"/>
-
-\</div>
+</div>
